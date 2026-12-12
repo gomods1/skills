@@ -23,7 +23,7 @@ Rule of thumb: **if the information is about where something is, or changes fast
 
 ## 0. Rules for action games
 
-core rules 1 to 25 apply; this is real-time play, so audio cues are on by default (core rule 22). These are added:
+core rules 1 to 26 apply; this is real-time play, so audio cues are on by default (core rule 22). These are added:
 
 - **G1. Every mode of play** (core rule 2), in action-game terms: phone/radial menus, mission results, death and arrest screens count among the screens; on foot, aiming, in cover, swimming, every vehicle class, falling/parachuting and cutscenes among the modes (section 4).
 - **G2. Review features never change game state** (core rule 7). Scans, object browsers, the map review cursor and status keys only read; they never move the player, the camera, the waypoint or the clock. Facing a target, lock-on, setting a waypoint and autopilot are actions on keys of their own.

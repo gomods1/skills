@@ -49,7 +49,7 @@ Anything the HUD shows only as color or flashing (health bar turning red, the mi
 - **Objective text** ("Go to the ...", "Kill the ...", "Lose the police") → speech, Story buffer, and the objective key. Objective text often marks words by color (a person, a destination, a vehicle, an enemy); when the color carries the meaning, convert it into a category the guidance can use (9.5) or into words.
 - **Subtitles and dialogue**: speak them (a setting; voice acting is audible, but subtitles also name the speaker and cover characters speaking over gunfire and radio). Dialogue during driving competes with directions: directions win, subtitles go to the buffer.
 - **Big messages**: mission passed/failed and the **reason**, death/arrest, checkpoints, notifications, feed messages, timers and counters shown on screen ("2:30 remaining", "3 of 5").
-- **Cutscenes**: announce start and "press X to skip", speak subtitles, announce when control returns (mode tracker).
+- **Cutscenes**: announce start and "press X to skip", speak subtitles, describe what is shown between the lines (base §13.9), announce when control returns (mode tracker).
 - **Loading screens**: announce loading and the tip text; announce when control returns.
 
 ### 9.5 Map markers, the map and missions

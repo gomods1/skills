@@ -41,9 +41,9 @@ If success depends on reaction to visual events, speech is too slow on its own. 
 
 A virtual cursor over the map's nodes or regions without moving the real selection. Build the list from the **live map UI first** (it reflects exactly what a sighted player sees) and fall back to state data when the UI is not loaded. Say what each node is, whether it is reachable, and what leads to it.
 
-### 13.6 to 13.8
+### 13.6 to 13.9
 
-Cinematic narration (13.6): game-mod-narration. Audio cues (13.7): game-mod-audio-cues. Speech timing in real time (13.8): game-mod-speech.
+Cinematic narration (13.6) and scene and cinematic description (13.9, required where the game has scenes or cinematics, rule 26): game-mod-narration. Audio cues (13.7): game-mod-audio-cues. Speech timing in real time (13.8): game-mod-speech.
 
 ## Genre additions
 

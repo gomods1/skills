@@ -25,7 +25,7 @@ They are the playbook that used to be `START_HERE.md` plus the `template_*.md` g
 | `game-mod-settings-help` | Mod settings in the game's options, F1 help |
 | `game-mod-localization` | Text cleanup pipeline, keywords, shipping in every language |
 | `game-mod-gameplay` | Gameplay patterns: events, targeting, review cursors, real-time worlds, map review |
-| `game-mod-narration` | Cinematic narration |
+| `game-mod-narration` | Audio description of scenes, cutscenes and cinematics from the game's assets and screenshots (required where the game has them), cinematic narration |
 | `game-mod-audio-cues` | Cue engine, generated cues, cue types, the single mapping, glossary and practice |
 | `game-mod-playtesting` | Debug loop, playtest harness, coverage, edge cases, blindfold passes |
 

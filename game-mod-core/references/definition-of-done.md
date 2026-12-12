@@ -25,6 +25,7 @@ Part of **game-mod-core**. Numbers are sections of the base playbook (map in gam
 - [ ] Log is free of hook failures and recurring exceptions; an unsupported game build is detected, announced and left unhooked.
 - [ ] The mod works when the game is started the way players start it (through Steam or its store launcher), not only from the exe as in development.
 - [ ] Every audio cue is in the audio glossary and `CUES.md`, follows the single mapping (13.7), and can be disabled by family. Real-time speech never arrives stale; nothing that needs repeating every second relies on speech.
+- [ ] Every cutscene, video, story scene and set piece the game has is described (rule 26, 13.9): written from the assets or screenshots, listed in `NARRATION.md` with its source, spoken in the gaps between voiced lines, in every language the mod ships.
 - [ ] Every assist is off by default or explicitly chosen, and listed in the README (rule 22). The game's own accessibility features are documented in the README along with how the mod complements them (rule 24).
 - [ ] Removing the mod leaves every save loadable. No development helper is present in the release build.
 - [ ] The mod is inert in online and multiplayer sessions, unless online support was agreed with the user after the offline game was done (rule 25).

@@ -32,7 +32,7 @@ Rule of thumb: **if it matters within the next second of the fight, it is a cue 
 
 ## 0. Rules for fighting games
 
-core rules 1 to 25 apply; the fight is real-time play, so its cues are on by default (core rule 22). These genre rules add to them.
+core rules 1 to 26 apply; the fight is real-time play, so its cues are on by default (core rule 22). These genre rules add to them.
 
 **G1. Offline first** (core rule 25). Until the offline game is done, the mod never acts in an online session: ranked, casual, lobbies, online towers, replays downloaded from others, spectating. It detects one and goes completely inert (no hooks acting, no cues, no memory reads that feed a cue). Online support comes later, only as agreed with the user; anti-cheat is never touched (section 1). Local versus (two players at one PC) is offline and fully supported.
 

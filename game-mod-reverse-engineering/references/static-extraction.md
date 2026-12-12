@@ -41,6 +41,7 @@ Static analysis answers "what does this function do". It is slow at "which funct
 
 - Identify each proprietary container by magic bytes and structure; check community documentation; write a **Python extractor in `tools/`** and verify it round-trips or at least extracts files that open correctly.
 - Find: string tables per language (the mod needs the same strings the game shows), object/item/character definitions, UI layout files (XAML, prefabs, SWF, HTML; custom toolkits often describe screens in data: a free screen inventory, plus the names of bound view-model properties), scripts/bytecode, icon and sprite sheets with names, default key bindings for keyboard and controller.
+- **Scene and cutscene material** for descriptions (rule 26, 13.9): pre-rendered videos, cutscene timelines and sequence files, backgrounds, event images (CGs), character sprites and portraits with their names, storyboards and key art, and the subtitle or dialogue timing of each scene. Open the images: they are what the descriptions are written from.
 - Game logic stored as data (scripts, behavior trees, rule tables) should be dumped to readable text. It explains what the player-facing mechanics are and which exe primitives they call.
 
 ### 4.5 Build a map of the game
@@ -56,6 +57,7 @@ Locate and document in `CLAUDE.md` the following. Nearly every game has an equiv
 - **Preview/simulation modes**: games that preview outcomes by running real logic with a flag set. Find that flag now; it is the source of phantom announcements later.
 - The **tooltip / hover system**: how hover text is assembled. Usually the best source of explanations.
 - The **notification / message system**: toasts, banners, hint lines and popups that appear on their own. These are what rule 20 says to read as they appear.
+- The **cutscene and scene system**: how cutscenes, videos and scene changes start, their IDs, and where the current playback position or scene state can be read, so descriptions can be triggered and timed (13.9).
 - The **options screen**: how its tabs and controls are built and how values are saved, so the mod can add a settings tab of its own (section 16).
 - The **current language**: where the setting lives, which languages the game supports, and how the game reacts when it changes (section 14).
 - The **selection, targeting and command flow**: how the player picks something and tells the game what to do with it, down to the function that takes (actor, action, target) with no mouse coordinates involved. That function is what the mod will call.

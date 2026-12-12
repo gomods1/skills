@@ -13,7 +13,7 @@ The goal: **a blind player can start the game, finish a run, and use every scree
 
 ## 0. Rules for roguelikes and deckbuilders
 
-core rules 1–25 all apply. This genre adds:
+core rules 1–26 all apply. This genre adds:
 
 G1. **Cards are concise on focus** (with core rule 5). Focus on a card says name, cost and stats. Rarity, rules text, keyword explanations and flavor text go into a buffer the player reads on demand (section 5).
 

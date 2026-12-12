@@ -11,7 +11,7 @@ Dialogue is where most of an RPG's content lives. It must be flawless.
 - **Checks and dice**: if the game shows a roll (dice animation, target number, modifiers, advantage/disadvantage, bonuses like inspiration or a spell), announce the setup ("Persuasion check, difficulty 15, your bonus +5, advantage"), make every pre-roll choice keyboard-reachable (add bonus, use a reroll resource), speak the rolled value, total and outcome, and keep it all in the Combat log/Dialogue buffer.
 - **Reactions**: "Karlach approves" style popups are events; the conversation continues.
 - **Timed choices**: say how long remains, or better, find the game's own option to disable the timer.
-- **Cutscenes**: announce start, skip key, speak subtitles, announce when control returns.
+- **Cutscenes**: announce start, skip key, speak subtitles, describe what is shown between the lines (base §13.9), announce when control returns.
 - **Books, letters, notes, inscriptions**: read into the Story buffer, paginated by sentence.
 - **Journal**: quests as a list (active, completed, failed), each with its entries in order; codex/glossary entries as a list; the tutorial log.
 - **Barks** (ambient NPC chatter): ambient priority, off at low verbosity.

@@ -10,7 +10,7 @@ The ladder as a list: each opponent (name, variation), modifiers, rewards, progr
 
 ### 17.2 Story
 
-- **Cutscenes**: announce start and the skip key; speak subtitles with speaker names into the Story buffer; announce when a fight begins, which character the player controls in it, and who the opponent is (story modes switch characters constantly).
+- **Cutscenes**: announce start and the skip key; speak subtitles with speaker names into the Story buffer; describe what is shown between the lines (base §13.9); announce when a fight begins, which character the player controls in it, and who the opponent is (story modes switch characters constantly).
 - **Quick-time events**: announce the prompt immediately with the required key, the time available, and the result. If the game uses directions relative to the camera, translate them to the player's keys.
 - **Chapter select**: chapters and fights as a list with completion state.
 - **Branches**: choice points announced with their options.

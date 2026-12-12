@@ -25,7 +25,7 @@ Dialogue sits across all three and is the heart of most RPGs; it gets its own se
 
 ## 0. Rules for RPGs
 
-core rules 1–25 apply. In RPGs they also cover:
+core rules 1–26 apply. In RPGs they also cover:
 
 - **core rule 2**: level-up, dice or skill-check overlays, reaction/interrupt prompts, rest and camp screens, death and game-over screens all count among the screens; exploration, dialogue, combat, stealth, trading, crafting, world-map travel and cutscenes among the play modes (section 6).
 - **core rule 7**: the battlefield review cursor, the world cursor, the scan, the entity browser and the map review only read. Walking there, facing that and casting at that are actions on keys of their own.

@@ -34,7 +34,7 @@ The most important cue of all is the **Steering Guide** (14.5): a continuous pan
 
 ## 0. Rules for racing games
 
-core rules 1 to 25 all apply; the drive is real-time play, so its cues are on by default (core rule 22). These are added for racing games, numbered G1, G2, … so they never collide with the core rules' numbers.
+core rules 1 to 26 all apply; the drive is real-time play, so its cues are on by default (core rule 22). These are added for racing games, numbered G1, G2, … so they never collide with the core rules' numbers.
 
 - **G1. Offline first** (core rule 25). Until the offline game is done, the mod never acts in an online session: ranked or casual multiplayer, lobbies, leaderboard-submitting time trials, ghosts downloaded from other players, clubs and online championships. It detects one and goes completely inert (no hooks acting, no cues, no assists, no memory reads that feed a cue). Online support comes later, only as agreed with the user; anti-cheat is never touched (section 1). Local split-screen against another person is offline and supported, with assists disclosed (section 16.4).
 - **G2. Traverse every screen and every mode of play** (core rule 2, extended to race states). Build a complete inventory of screens *and* race states (section 6) and drive each entry to "verified". Garage, dealer, career calendar, event setup, tuning, upgrades, livery and photo mode, replays, results and rewards, license tests and tutorials, profile and login prompts, credits and error dialogs all count; so do the grid, rolling starts, formation laps, the pit lane and pit stops, safety car and yellow flags, penalties, spins, crashes and resets, off-track excursions, the last lap, the finish and the cool-down lap.

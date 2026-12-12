@@ -27,7 +27,7 @@ These skills hold the playbook that used to live in `START_HERE.md` and the `tem
 | game-mod-localization | 14 text pipeline, keywords, localization | Cleaning text; the mod's strings in every language |
 | game-mod-settings-help | 15 help, 16 configuration | Mod settings, the options tab, F1 help |
 | game-mod-gameplay | 13 (13.1 to 13.5) gameplay patterns | The playing part of the game |
-| game-mod-narration | 13.6 cinematic narration | Scene, action and cutscene descriptions |
+| game-mod-narration | 13.9 scene and cinematic description, 13.6 cinematic narration | The game has cutscenes, videos, story scenes or set pieces (rule 26); narrating actions |
 | game-mod-audio-cues | 13.7 audio cues | Any sound cue, spatial audio, the audio glossary |
 | game-mod-playtesting | 17 test and debug loop, playtesting | Testing in the running game; `PLAYTEST.md` |
 
@@ -53,7 +53,7 @@ Genre skills, when one fits the game:
 1. Reconnaissance (2), static extraction (4), dynamic analysis (5): game-mod-reverse-engineering.
 2. Screen and play-mode inventory (6, mandatory): [references/screen-inventory.md](references/screen-inventory.md).
 3. Architecture and scaffold (7), hooking (9): game-mod-architecture. Speech (8) comes with the scaffold: game-mod-speech.
-4. Then the features, in the order the roadmap needs them: focus, text and navigation (10), buffers (11), input (12), gameplay (13), text and localization (14), help and settings (15, 16), narration and audio cues (13.6, 13.7).
+4. Then the features, in the order the roadmap needs them: focus, text and navigation (10), buffers (11), input (12), gameplay (13), text and localization (14), help and settings (15, 16), scene and cinematic description (13.9), narration and audio cues (13.6, 13.7).
 5. Test throughout, in the running game (17): game-mod-playtesting.
 6. Before calling a milestone or the release done: the definition of done (19) and the pitfalls audit (18) in [references/definition-of-done.md](references/definition-of-done.md).
 
@@ -89,6 +89,7 @@ Genre skills, when one fits the game:
 23. **Ask the engine; never reimplement the game's rules or geometry.** Pathfinding, navmesh or tile grid, raycasts and line of sight, hit-chance and damage previews, movement-cost previews, area targeting, legality ("can this character use this item now", "is this a valid drop"): call the game's own queries, the same ones its UI uses.
 24. **Build on the game's own accessibility, do not fight it.** Some games ship accessibility features of their own: menu narration, text-to-speech, audio cues, audio description. Find them first (section 2). Where they exist and work, make them easy to turn on and fill only the gaps; never play a second, different cue for the same thing on top of the game's own, and never let the mod and the game's narration read the same focus change (8.1). Where they exist but miss screens, modes or information, the mod covers exactly those.
 25. **Offline first.** Until the offline game is done (section 19), the mod detects online and multiplayer sessions and goes completely inert there: no hooks acting, no cues, no assists. Local play on one machine (couch versus or co-op) is offline. Once the offline game is done, online play can be looked at with the user, game by game. Anti-cheat is never touched (section 1).
+26. **Describe what happens on screen.** Where the game has clear scenes or cinematics (cutscenes and videos, story scenes, visual novel and adventure scenes, set pieces and scripted events), the mod describes them the way audio description does for film: where the scene is, who is in it, what they do and what changes, spoken in the gaps between voiced lines, so the blind player gets the immersion and the story a sighted player takes from the picture. Write the descriptions by **looking at the game's own assets** (backgrounds, event images, sprites, frames of its videos, cutscene timelines) **and at screenshots** of the running game, whenever the material can be seen; ground every detail in what was seen (rule 13). This applies in every genre that has such scenes, and is on by default. How: 13.9 (game-mod-narration).
 
 ## 1. What you may do on this machine
 

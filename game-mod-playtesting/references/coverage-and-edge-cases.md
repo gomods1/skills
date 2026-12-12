@@ -41,6 +41,7 @@ Test every item on every screen or mode where it applies. These are where blind 
 - Placement and targeting modes: invalid positions, cancel, the game ending the mode itself.
 - World cursors and browsers in crowded, empty and multi-level scenes; objects appearing and disappearing while browsing.
 - Timed prompts and notifications arriving while the player is in a menu or reading a buffer.
+- Every cutscene, video and scene change: its description (13.9) spoken in the gaps, never over a voiced line, paused and skipped with the scene, dropped when stale; skipping a cutscene halfway.
 
 **Robustness**
 
